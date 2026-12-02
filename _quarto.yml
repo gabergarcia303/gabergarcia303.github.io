@@ -3,20 +3,16 @@ project:
   output-dir: docs
 
 website:
-  title: "gabergarcia303.github.io"
+  title: "Gabriel Garcia"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: hobbies.qmd
+        text: Hobbies
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: vapor
     css: styles.css
     toc: true
-
-
-
